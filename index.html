@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmospheric Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <div class="background-container"></div>
+    <div class="layout-container">
+        <div class="app-card">
+            <!-- (Weather card content is unchanged) -->
+            <div class="search-container">
+                <input type="text" class="city-input" placeholder="Enter a city name...">
+                <button class="search-btn"><i class="fas fa-search"></i></button>
+                <button class="location-btn" aria-label="Use my location"><i class="fas fa-map-marker-alt"></i></button>
+            </div>
+            <div class="loading-spinner active"></div>
+            <div class="error-message"><p>City not found.</p></div>
+            <div class="weather-content-wrapper hidden">
+                <section class="main-weather">
+                    <div class="location-info">
+                        <h2 class="city-name">London</h2>
+                        <p class="current-date">Sunday, 15 October</p>
+                    </div>
+                    <div class="weather-summary">
+                        <img src="https://openweathermap.org/img/wn/10d@4x.png" alt="Weather icon" class="weather-icon">
+                        <div class="temp-info">
+                            <h1 class="weather-temp">14<span class="degree-symbol">°c</span></h1>
+                            <p class="weather-description">Light Rain</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="advanced-details">
+                    <h3>Air Conditions</h3>
+                    <div class="details-grid">
+                        <div class="detail-card"><i class="fas fa-temperature-three-quarters"></i><div><p>Feels Like</p><p class="feels-like">12°</p></div></div>
+                        <div class="detail-card"><i class="fas fa-tint"></i><div><p>Humidity</p><p class="humidity">88%</p></div></div>
+                        <div class="detail-card"><i class="fas fa-wind"></i><div><p>Wind Speed</p><p class="wind-speed">22 km/h</p></div></div>
+                        <div class="detail-card"><i class="fas fa-sun"></i><div><p>Sunrise / Sunset</p><p class="sunrise-sunset">6:30 AM / 7:30 PM</p></div></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <!-- This panel is now the Quote Panel -->
+        <div id="quote-panel" class="animation-panel">
+            <div class="quote-wrapper">
+                <p class="quote-text">"The best way to predict the future is to create it."</p>
+                <p class="quote-author">- Abraham Lincoln</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
